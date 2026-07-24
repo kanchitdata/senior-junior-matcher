@@ -1,5 +1,7 @@
 data
 .venv/
-__pycache__
+__pycache__/
 fix.ipynb
 senior_junior.py
+beta.ipynb
+senior_junior.ipynb
